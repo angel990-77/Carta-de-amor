@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta para Ti 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="book">
+    <div class="page active">
+      <h1>💞 Para mi amor 💞</h1>
+      <p>Esta carta es un pedacito de todo lo que siento por ti 💖</p>
+      <button onclick="nextPage()">Siguiente ➜</button>
+    </div>
+    <div class="page">
+      <img src="foto.jpg" alt="Nosotros dos" class="photo">
+      <p>Contigo todo se siente más bonito 💫</p>
+      <button onclick="nextPage()">Siguiente ➜</button>
+    </div>
+    <div class="page">
+      <p>Gracias por ser mi razón de sonreír cada día 🌹</p>
+      <button onclick="nextPage()">Siguiente ➜</button>
+    </div>
+    <div class="page">
+      <h2>💖 Te amo 💖</h2>
+      <p>Y esta carta siempre será tuya 💌</p>
+    </div>
+  </div>
+
+  <script>
+    let current = 0;
+    const pages = document.querySelectorAll('.page');
+
+    function nextPage() {
+      pages[current].classList.remove('active');
+      current = (current + 1) % pages.length;
+      pages[current].classList.add('active');
+    }
+  </script>
+</body>
+</html>
